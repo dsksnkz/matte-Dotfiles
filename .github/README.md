@@ -15,9 +15,6 @@ chmod +x install.sh && ./install.sh
 
 <img src="hyprlanddemo.png">
 
-
-<img src="winDemo">
-
 # credits
 - Rofi Menu: bintangm
 - Waybar: Zeibytes
